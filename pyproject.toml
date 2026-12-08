@@ -7,39 +7,39 @@ name = "pyweblight"
 version = "0.0.6"
 requires-python = ">=3.14"
 authors = [
-	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" }
+	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" },
 ]
 maintainers = [
-	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" }
+	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" },
 ]
 description = "Pyweblight is a small configurable web server for developers"
 readme = "README.md"
 license = "MIT"
-keywords=[
-    "http",
-    "https",
-    "apache",
-    "python",
-    "python3",
-    "server",
-    "web",
+keywords = [
+	"http",
+	"https",
+	"apache",
+	"python",
+	"python3",
+	"server",
+	"web",
 ]
 classifiers = [
-    "Development Status :: 4 - Beta",
-    "Environment :: Console",
-    "Operating System :: OS Independent",
-    "Programming Language :: Python",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.14",
-    "Topic :: Utilities",
-    "License :: OSI Approved :: MIT License",
+	"Development Status :: 4 - Beta",
+	"Environment :: Console",
+	"Operating System :: OS Independent",
+	"Programming Language :: Python",
+	"Programming Language :: Python :: 3",
+	"Programming Language :: Python :: 3 :: Only",
+	"Programming Language :: Python :: 3.14",
+	"Topic :: Utilities",
+	"License :: OSI Approved :: MIT License",
 ]
 dependencies = [
-    "python-daemon",
-    "pytconf",
-    "pylogconf",
-    "multipart",
+	"python-daemon",
+	"pytconf",
+	"pylogconf",
+	"multipart",
 ]
 
 [project.urls]
@@ -65,18 +65,18 @@ packages = ["src/pyweblight"]
 
 [tool.hatch.build.targets.sdist]
 include = [
-    "src/pyweblight/",
-    "README.md",
-    "LICENSE",
-    "pyproject.toml"
+	"src/pyweblight/",
+	"README.md",
+	"LICENSE",
+	"pyproject.toml",
 ]
 exclude = [
-    ".gitignore",
-    ".github/",
-    "tests/",
-    "docs/",
-    "config/",
-    "*.md",
+	".gitignore",
+	".github/",
+	"tests/",
+	"docs/",
+	"config/",
+	"*.md",
 ]
 
 [tool.pyrefly]
@@ -86,15 +86,15 @@ exclude = [
 min-severity = "warn"
 python-version = "3.14"
 search-path = [
-    "src",
-    ".",
+	"src",
+	".",
 ]
 
 # pyrefly's bundled stubs named "multipart" describe python-multipart, an
 # older package of the same import name. The one installed here is
 # multipart 2, which has parse_form_data.
 ignore-missing-imports = [
-    "multipart.*",
+	"multipart.*",
 ]
 
 [tool.pyrefly.errors]
@@ -117,9 +117,9 @@ prerelease = "disallow"
 
 [dependency-groups]
 dev = [
-    "pyrefly",
-    "pytest",
-    "python-multipart",
-    "ruff",
-    "sphinx",
+	"pyrefly",
+	"pytest",
+	"python-multipart",
+	"ruff",
+	"sphinx",
 ]
