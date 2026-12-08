@@ -2,7 +2,6 @@
 main entry point to the program
 """
 
-
 import pylogconf.core
 from pytconf import config_arg_parse_and_launch, register_endpoint, register_main
 

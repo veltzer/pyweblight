@@ -97,7 +97,7 @@ class MyHandler(StoppableHttpRequestHandler):
         self.write("<html><body>")
         for x in os.listdir(real_path):
             ref = os.path.join("http://localhost:8001", self.path, x)
-            message = "<a href=\"" + ref + "\">" + x + "</a><br/>"
+            message = '<a href="' + ref + '">' + x + "</a><br/>"
             self.write(message)
         self.write("</body></html>")
 
@@ -116,8 +116,7 @@ class MyHandler(StoppableHttpRequestHandler):
                 if mimetype[0]:
                     self.handle_static(resolved, mimetype)
                     return
-                self.send_error(
-                    500, f"Unrecognized file type: {self.path}")
+                self.send_error(500, f"Unrecognized file type: {self.path}")
                 return
             if os.path.isdir(resolved):
                 self.handle_dir(real_path)
